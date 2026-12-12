@@ -1,0 +1,16 @@
+Package: d4rk-h3ll
+Version: 1.0.0
+Architecture: all
+Maintainer: D4RK-H3LL Maintainer <d4rk-h3ll@users.noreply.github.com>
+Installed-Size: 8
+Depends: python
+Homepage: https://github.com/
+Description: D4RK-H3LL terminal menu
+ Ferramentas de diagnostico e utilitarios para Termux.
+Filename: dists/stable/main/binary-all/d4rk-h3ll_1.0.0_all.deb
+Size: 3364
+MD5Sum: 5d19d959dec3f8701b4cccfd9cc711a9
+SHA1: ed9380a34857b3f33ca59aed6ef22f0e077c99ef
+SHA256: 9bdda8f27702c963481b1aadd088a051e9e0c918ec4ef23b3b52d5bf63c54654
+SHA512: 73f1d6a141a585375d9db16359027181f1d1d7223035b05503158f0aa5963698f1368c66bacae593d6ee1be5f59961878711330052e3c09227a475ff0e8b1a46
+
